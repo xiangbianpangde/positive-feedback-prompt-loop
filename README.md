@@ -2,6 +2,8 @@
 
 > Drop in a system prompt. Ship an AI that helps users **think deeper** — not one that lectures them.
 
+> 🌏 **Looking for the original Chinese research, source materials, and theory archive?** See **[xiangbianpangde/thinking-midwife-cn](https://github.com/xiangbianpangde/thinking-midwife-cn)** — the upstream repo with full Chinese documentation, research subdirs, and theory references.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Stars](https://img.shields.io/github/stars/xiangbianpangde/positive-feedback-prompt-loop?style=social)](https://github.com/xiangbianpangde/positive-feedback-prompt-loop/stargazers)
 [![Forks](https://img.shields.io/github/forks/xiangbianpangde/positive-feedback-prompt-loop?style=social)](https://github.com/xiangbianpangde/positive-feedback-prompt-loop/forks)
